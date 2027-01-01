@@ -4,6 +4,7 @@ import java.util.List;
 
 import Model.Message;
 
+/** Defines message operations used by the controller. */
 public interface MessageService {
 
     Message createNewPost(Message message);
@@ -17,5 +18,4 @@ public interface MessageService {
     Message updateMessage(int message_id, Message message);
 
     List<Message> getAllMessagesByUser(int account_id);
-    
 }
