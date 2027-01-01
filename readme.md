@@ -1,3 +1,36 @@
+# Social Media Blog API — Javalin & JDBC
+
+A Java REST API built during the Revature pre-employment training program. It supports account registration and login, message creation, retrieval, updates, deletion, and filtering messages by author.
+
+## Technology and structure
+
+- Java 11, Maven, H2, Javalin 5, JDBC, Jackson
+- Controller: HTTP routes and request/response handling.
+- Service: validation and application logic.
+- DAO: parameterized SQL queries and mapping query results to Java objects.
+- Tests: supplied Revature endpoint tests.
+
+## API overview
+
+| Method | Route | Purpose |
+| --- | --- | --- |
+| POST | `/register` | Create an account |
+| POST | `/login` | Verify credentials |
+| POST | `/messages` | Create a message |
+| GET | `/messages` | List messages |
+| GET | `/messages/{message_id}` | Retrieve a message |
+| PATCH | `/messages/{message_id}` | Update message text |
+| DELETE | `/messages/{message_id}` | Delete a message |
+| GET | `/accounts/{account_id}/messages` | List an author's messages |
+
+## Running the tests
+
+With Java 11 and Maven installed, run `mvn test` from the repository root. The Javalin entry point is `Main.java`, which starts the API on port 8080. Tests initialize the H2 database using the supplied SQL script.
+
+This is a training project, not a production authentication system. The original assignment requirements are preserved below.
+
+---
+
 # Project: Social media blog API
 
 ## Background 
